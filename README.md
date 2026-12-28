@@ -65,17 +65,30 @@
 
 ## 📊 GitHub Stats & Activity
 
-[[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sanuga7&theme=tokyonight]](https://github.com/Ashutosh00710/github-readme-activity-graph)
+<p align="center">
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sanuga7&theme=tokyonight" alt="Sanuga's GitHub Activity Graph" />
+  </a>
+</p>
 
-| [https://github-stats-extended.vercel.app/api?username=Sanuga7&show_icons=true&theme=tokyonight] | [https://streak-stats.demolab.com/?user=Sanuga7&theme=tokyonight] |
-| --- | --- |
-| [https://github-stats-extended.vercel.app/api/top-langs/?username=Sanuga7&theme=tokyonight] | [https://github-stats-extended.vercel.app/api?username=Sanuga7&show_icons=true&locale=en&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight] |
+<table align="center">
+  <tr>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=Sanuga7&show_icons=true&theme=tokyonight" alt="Sanuga's GitHub Stats" /></td>
+    <td><img src="https://streak-stats.demolab.com/?user=Sanuga7&theme=tokyonight" alt="Sanuga GitHub Streak" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sanuga7&theme=tokyonight" alt="Top Languages" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=Sanuga7&show_icons=true&locale=en&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight" alt="My GitHub Stats" /></td>
+  </tr>
+</table>
 
 ---
 
 ## 🤣 Random Developer Joke
 
-[https://readme-jokes.vercel.app/api?theme=tokyonight]
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight" alt="Jokes Card" />
+</p>
 
 ---
 
