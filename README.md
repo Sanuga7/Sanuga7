@@ -1,15 +1,11 @@
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
+<a href="#"><img width="100%" height="175" src="https://i.imgur.com/iXuL1HG.png" alt="Header banner" /></a>
 
-<h3 align="center">Hey there, I'm <a href="https://sanuga-kusalwin.vercel.app/">Sanuga Kusalwin</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h3>
+<h3 align="center">Hey there, I'm <a href="https://sanuga-kusalwin.vercel.app/">Sanuga Kusalwin</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Waving hand" /></h3>
 
 <p align="center">
-  <a href="https://sanuga-kusalwin.vercel.app/"><img alt="Portfolio" title="Visit my Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome"/></a> 
+  <a href="https://sanuga-kusalwin.vercel.app/"><img alt="Portfolio" title="Visit my Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome"/></a>
   <a href="https://github.com/Sanuga7"><img alt="Follow on GitHub" title="Follow me on GitHub" src="https://img.shields.io/github/followers/Sanuga7?color=236ad3&style=for-the-badge&logo=github&label=Follow"/></a>
   <img alt="Visitor Badge" src="https://visitor-badge.laobi.icu/badge?page_id=Sanuga7.sanuga7" width="94"/>
-</p>
-
-</p>
-
 </p>
 
 ---
@@ -26,21 +22,30 @@
 
 ## 🚀 Projects
 
+- 🔹 **BookVerse Online Library Portal** (📍 _In Progress_)  
+  Jakarta EE 11 web application built with Servlets, JSP, JavaBeans, EL, JSTL 3.0, Custom Tags, and Servlet Filters on GlassFish 7.1.1.
+
+- 🔹 **SkillHub Training Academy**  
+  Web-based training management portal built with Java Servlets, JSP, MVC architecture, Web Listeners, Session Management, and Role-Based Access Control (RBAC) on GlassFish 7.1.1.
+
+- 🔹 **CMS**  
+  Full-stack school content management system and portal built with TypeScript/Next.js, Express, Prisma ORM, and PostgreSQL.
+
+- 🔹 **ChronoCraft**  
+  E-commerce luxury watch store web application.
+
 - 🔹 **Elisha Creation (Java Desktop App)**  
   Inventory Management System for a clothing shop built using Java.
 
 - 🔹 **Elisha Creation (E-commerce Website)**  
   Online shopping website developed with HTML, CSS, JavaScript, and PHP.
 
-- 🔹 **Blue Mart** (📍 _In Progress_)  
-  Group project — a POS (Point of Sale) system for small businesses.
-
 ---
 
 ## 🌱 Currently Learning
 
 - 🧠 Expanding knowledge in **Web Development**, **AI/ML**, **Mobile Apps**, and **Cybersecurity**.  
-- 🛠️ Currently building **Blue Mart** — a fully functional POS system.
+- 🛠️ Currently building **BookVerse** — a Jakarta EE online library portal.
 
 ---
 
@@ -60,17 +65,17 @@
 
 ## 📊 GitHub Stats & Activity
 
-[![Sanuga's GitHub Activity Graph]([https://activity-graph.herokuapp.com/graph?username=Sanuga7&theme=tokyonight](https://activity-graph.vercel.app/graph?username=Sanuga7&theme=tokyonight))](https://git.io/praveenscience)
+[[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sanuga7&theme=tokyonight]](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
-| ![Sanuga's github stats](https://github-readme-stats.vercel.app/api?username=Sanuga7&show_icons=true&theme=tokyonight) | ![Sanuga GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Sanuga7&theme=tokyonight) |
+| [https://github-stats-extended.vercel.app/api?username=Sanuga7&show_icons=true&theme=tokyonight] | [https://streak-stats.demolab.com/?user=Sanuga7&theme=tokyonight] |
 | --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanuga7&theme=tokyonight&cache_seconds=0) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=Sanuga7&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
+| [https://github-stats-extended.vercel.app/api/top-langs/?username=Sanuga7&theme=tokyonight] | [https://github-stats-extended.vercel.app/api?username=Sanuga7&show_icons=true&locale=en&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight] |
 
 ---
 
 ## 🤣 Random Developer Joke
 
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=tokyonight)
+[https://readme-jokes.vercel.app/api?theme=tokyonight]
 
 ---
 
